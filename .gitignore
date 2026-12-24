@@ -1,0 +1,17 @@
+*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/agi_audio.py
+!/ia_ligera.py
+!/tarifador.py
+!/pruebas.py
+!/configurar.sh
+!/integrar.sh
+!/servicio.sh
+!/red.sh
+!/ollama.sh
+!/correo-local.sh
+!/tts_festival.sh
+!/tts_tarifa.sh
+!/datos.sql
